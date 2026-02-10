@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Smooth global feel */
+html, body {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-gradient-to-br from-lavender via-love to-sky text-gray-700;
+  font-family: 'Poppins', sans-serif;
+  overflow-x: hidden;
+}
